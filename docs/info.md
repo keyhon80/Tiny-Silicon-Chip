@@ -9,12 +9,15 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+A VGA sync generator produces 640x480 timing from the 25.175 MHz clock. Five checkerboard
+layers scroll at different speeds based on a frame counter, and are combined with
+dithering to create a layered animated pattern.
 
 ## How to test
 
-Explain how to use your project
+Connect a TinyVGA PMOD to the output pins and a VGA monitor. Reset the design and
+the animation starts automatically.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+TinyVGA PMOD, VGA monitor
